@@ -2,8 +2,8 @@
 # its release, the release's own zip. Written at each release by skwir's
 # `just cask <tag>` (tools/package/cask.py), not by hand.
 cask "skwir" do
-  version "0.9.1"
-  sha256 "c7e007b01d3ed340ba1c8b22d00fae1bf49f34134b1cc77846ab5f2ec0c623d2"
+  version "0.9.2"
+  sha256 "305e67c031f2e21d0305fbc72a64371413dff9839fe6c5be7d6385f5ef02b1e0"
 
   url "https://github.com/skwir-org/skwir/releases/download/v#{version}/skwir-#{version}-macos-arm64.zip"
   name "Skwir"
