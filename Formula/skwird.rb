@@ -7,8 +7,8 @@
 class Skwird < Formula
   desc "Index of file names kept current, answered over a local socket"
   homepage "https://github.com/skwir-org/skwird"
-  url "https://github.com/skwir-org/skwird/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "94954733e71c09c9d7bfbe1ae1377ae15ccc24ed738d6c4da44ff7acc6ba821a"
+  url "https://github.com/skwir-org/skwird/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "15b5022a367e44cfba5f1e49f2852b1d38c9cc0727de7efc876351f827b8be68"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/skwir-org/skwird.git", branch: "main"
 
